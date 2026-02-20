@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FASHION STYLE</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <h1>Fashion Style</h1>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="galerie.html">Galerie</a>
+            <a href="apropos.html">A Propos</a>
+            <a href="contact.html">Contact</a>
+            <a href="commande.html">Commande</a>
+        </nav>
+          <h2>Nos habillements</h2>
+        <div class="card">
+            <span id="cart-count">0</span>
+
+        </div>
+    </header>
+
+    <section class="products">
+
+        <!--Product 1 -->
+        <div class="product-card">
+            <img src="images/p1.jpg" alt="Habit 1">
+            <h3>Constume Elégante</h3>
+            <p>Constume moderne adaptée aux Wick-and</p>
+            <p class="price">35$</p>
+            <p class="stock">Disponible</p>
+            <button onclick="addtocart()">Ajouter au panier</button>
+        </div>
+
+        <!--Product 2 -->
+        <div class="product-card">
+            <img src="images/p2.jpg" alt="Habit 2">
+            <h3>Constume Homme</h3>
+            <p>Constume professinne; de haute qualité.</p>
+            <p class="price">80$</p>
+            <p class="stock">Disponible</p>
+            <button onclick="addtocart()">Ajouter au panier</button>
+        </div>
+
+        
+        <!--Product 3 -->
+        <div class="product-card">
+            <img src="images/p5.jpg" alt="Habit 3">
+            <h3>T-shirt Tendance</h3>
+            <p>T-shirt stylé pour un look moderne et décontracté.</p>
+            <p class="price">60$</p>
+            <p class="stock out"> Plus Disponible</p>
+    <button disabled>Indisponible</button>
+        </div>
+
+         <!--Product 4 -->
+        <div class="product-card">
+            <img src="images/p4.jpg" alt="Habit 4">
+            <h3>Constume Marque Turky</h3>
+            <p>Constume professinne; de haute qualité pour de responsable.</p>
+            <p class="price">100$</p>
+            <p class="stock">Disponible</p>
+            <button onclick="addtocart()">Ajouter au panier</button>
+        </div>
+    </section>
+    <footer>
+        <p>&copf; 2026 Fashion Style</p>
+    </footer>
